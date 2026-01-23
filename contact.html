@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+.container{
+    max-width:500px;
+    margin:40px auto;
+    background:#020617;
+    padding:20px;
+    border-radius:10px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+}
+
+input, textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px;
+    width:100%;
+    background:#6366f1;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+.error{
+    color:#f87171;
+    font-size:14px;
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Contact Me</h2>
+
+<form onsubmit="return validateForm()">
+
+<label>Name *</label>
+<input type="text" id="name">
+<div class="error" id="nameError">Please enter your name.</div>
+
+<label>Email *</label>
+<input type="email" id="email">
+<div class="error" id="emailError">Please enter a valid email.</div>
+
+<label>Message *</label>
+<textarea id="message"></textarea>
+<div class="error" id="msgError">Please write a short message.</div>
+
+<button type="submit">Send Message</button>
+</form>
+
+<hr>
+
+<h3>Direct Contact</h3>
+<p>
+Email:
+<a href="mailto:ruchitha2864@gmail.com">
+ruchitha2864@gmail.com
+</a><br>
+
+Phone:
+<a href="tel:+919380887122">
++91 9380887122
+</a>
+</p>
+
+<h3>Social</h3>
+<p>
+<a href="https://www.linkedin.com/in/ruchitha-d-d-24b8283a2?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app target"_blank">
+LinkedIn
+</a><br>
+
+<a href="https://github.com/ruchitha2864-afk" target="_blank">
+GitHub
+</a>
+</p>
+
+</div>
+
+<script>
+function validateForm(){
+    let valid = true;
+
+    
+    document.querySelectorAll(".error").forEach(e => e.style.display="none");
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const msg = document.getElementById("message").value.trim();
+
+    if(name === ""){
+        document.getElementById("nameError").style.display="block";
+        valid = false;
+    }
+
+    if(email === "" || !email.includes("@")){
+        document.getElementById("emailError").style.display="block";
+        valid = false;
+    }
+
+    if(msg === ""){
+        document.getElementById("msgError").style.display="block";
+        valid = false;
+    }
+
+    if(valid){
+        alert("Message sent successfully!");
+    }
+
+    return valid;
+}
+</script>
+
+</body>
+</html>

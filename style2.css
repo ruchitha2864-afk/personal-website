@@ -1,0 +1,162 @@
+body {
+header {
+background: #1e293b;
+color: #fff;
+padding: 30px 20px;
+text-align: center;
+}
+header h1 {
+margin: 0;
+font-size: 2.2rem;
+}
+header p {
+margin-top: 8px;
+font-size: 1.1rem;
+color: #cbd5e1;
+}
+nav {
+background: #0f172a;
+display: flex;
+justify-content: center;
+}
+nav a {
+color: #fff;
+padding: 12px 18px;
+text-decoration: none;
+font-size: 0.95rem;
+}
+nav a:hover {
+background: #334155;
+}
+.container {
+max-width: 1000px;
+margin: auto;
+padding: 20px;
+}
+section {
+background: #fff;
+margin-bottom: 20px;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+section h2 {
+margin-top: 0;
+color: #1e293b;
+}
+ul {
+padding-left: 20px;
+}
+.projects div {
+margin-bottom: 10px;
+padding: 10px;
+border-left: 4px solid #2563eb;
+background: #f8fafc;
+}
+footer {
+text-align: center;
+padding: 15px;
+background: #1e293b;
+color: #cbd5e1;
+}
+@media (max-width: 600px) {
+header h1 {
+font-size: 1.6rem;
+}
+nav {
+flex-direction: column;
+}
+nav a {
+text-align: center;
+}
+resume-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+  }
+  
+  .resume-btn:hover {
+    background-color: #0056b3;
+  }
+  about {
+    padding: 80px 10%;
+    background-color: #f4f6f8;
+  }
+  
+  
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #eef1f5;
+  }
+  
+
+  .container {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 20px;
+  }
+}  
+ @keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+#about,
+#skills,
+#projects,
+#contact {
+  animation: fadeIn 1s ease forwards;
+}
+ .project-card,
+.skills-list span {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover,
+.skills-list span:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+ button,
+a {
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              transform 0.3s ease;
+}
+
+button:hover,
+a:hover {
+  transform: scale(1.05);
+}
+ @keyframes fillBar {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.progress-bar {
+  animation: fillBar 1.5s ease forwards;
+}
+ #about h2,
+#skills h2,
+#projects h2,
+#contact h2 {
+  animation: fadeIn 1.2s ease;
+}
+  
